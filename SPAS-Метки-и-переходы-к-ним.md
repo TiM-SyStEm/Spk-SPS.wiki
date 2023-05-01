@@ -4,6 +4,7 @@ HelloLabel:
 PUSH inline "Hello world!"
 OUT
 JMP HelloLabel
+HALT
 ```
 Синтаксис: `[имя]:`. Указывает на номер инструкции, следующей сразу за ней, сама метка не является инструкцией (см. [здесь](https://github.com/TiM-SyStEm/Spk-SPS/wiki/SPAS-Основные-понятия))
 # Переходы
