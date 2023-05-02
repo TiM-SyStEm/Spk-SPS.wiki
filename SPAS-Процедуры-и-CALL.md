@@ -8,11 +8,11 @@
 Но также следует заметить следующее: как и метке после компиляции информация о процедуры остаётся только в виде адреса. Рассмотрим следующий листинг:
 ```asm
 JMP entry
-PROC hello:
+PROC hello
     PUSH inline "Hello world!"
     OUT
     RET
-PROC hi:
+PROC hi
     PUSH inline "Hi!"
     OUT
     RET
